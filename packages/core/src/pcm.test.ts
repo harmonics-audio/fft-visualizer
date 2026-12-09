@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { pcmToChannels } from './pcm'
+import { pcmToChannels } from './pcm.js'
 
 describe('pcmToChannels — 16-bit', () => {
   it('decodes interleaved stereo and mixes mono', () => {

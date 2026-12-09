@@ -1,4 +1,4 @@
-import type { FftProcessor } from '../wasm/pkg/fft_wasm'
+import type { FftProcessor } from '../wasm/pkg/fft_wasm.js'
 
 export type AudioSourceType = 'mic' | 'display'
 
@@ -107,7 +107,7 @@ export function createLocalAudio(options?: LocalAudioOptions): LocalAudioEngine 
 
   async function initProcessing(stream: MediaStream) {
     // Lazy-load WASM module
-    const wasmModule = await import('../wasm/pkg/fft_wasm')
+    const wasmModule = await import('../wasm/pkg/fft_wasm.js')
     const { FftProcessor } = wasmModule
 
     mediaStream = stream

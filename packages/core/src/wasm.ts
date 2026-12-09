@@ -1,1 +1,1 @@
-export { FftProcessor } from '../wasm/pkg/fft_wasm'
+export { FftProcessor } from '../wasm/pkg/fft_wasm.js'

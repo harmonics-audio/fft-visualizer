@@ -6,7 +6,7 @@ import {
   applyNoiseFloor,
   applySmoothing,
   updatePeaks
-} from './processing'
+} from './processing.js'
 
 describe('aggregateBins', () => {
   it('returns the source unchanged when target >= length', () => {

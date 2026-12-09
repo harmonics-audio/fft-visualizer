@@ -1,7 +1,7 @@
 import { describe, it, expect, afterEach } from 'vitest'
 import { act, createRef } from 'react'
 import { createRoot, type Root } from 'react-dom/client'
-import FFTVisualizer, { type FFTVisualizerHandle, type FFTVisualizerProps } from './FFTVisualizer'
+import FFTVisualizer, { type FFTVisualizerHandle, type FFTVisualizerProps } from './FFTVisualizer.js'
 
 // --- helpers --------------------------------------------------------------
 

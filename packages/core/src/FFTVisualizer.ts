@@ -1,4 +1,4 @@
-import { resolveGradientStops, buildGradientLUT, GRADIENT_LUT_SIZE, type GradientInput } from './gradients'
+import { resolveGradientStops, buildGradientLUT, GRADIENT_LUT_SIZE, type GradientInput } from './gradients.js'
 import {
   aggregateBins,
   aggregatePeaks,
@@ -6,8 +6,8 @@ import {
   applyNoiseFloor,
   applySmoothing,
   updatePeaks
-} from './processing'
-import { createLocalAudio, type LocalAudioEngine, type AudioDevice } from './localAudio'
+} from './processing.js'
+import { createLocalAudio, type LocalAudioEngine, type AudioDevice } from './localAudio.js'
 
 /**
  * FFTVisualizer — high-performance, framework-agnostic WebGL spectrum analyzer.

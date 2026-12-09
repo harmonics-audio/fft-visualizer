@@ -14,7 +14,14 @@ export default defineConfig({
       tsconfigPath: resolve(import.meta.dirname, 'tsconfig.build.json'),
       insertTypesEntry: true,
       include: ['src/**/*.ts', 'src/**/*.vue'],
-      exclude: ['src/**/*.test.ts']
+      exclude: ['src/**/*.test.ts'],
+      // SFC declarations are emitted as `X.vue.d.ts`, which node16/nodenext
+      // resolution only finds from a `./X.vue.js` specifier (bundler resolution
+      // accepts that too). Source keeps `./X.vue` so Vite can still resolve it.
+      beforeWriteFile: (filePath, content) => ({
+        filePath,
+        content: content.replace(/(['"]\.{1,2}\/[^'"]+\.vue)(['"])/g, '$1.js$2')
+      })
     })
   ],
   build: {

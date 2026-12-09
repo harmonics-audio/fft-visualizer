@@ -1,7 +1,7 @@
-import FFTVisualizer from './components/FFTVisualizer'
+import FFTVisualizer from './components/FFTVisualizer.js'
 
 export { FFTVisualizer }
-export type { FFTVisualizerProps, FFTVisualizerHandle } from './components/FFTVisualizer'
+export type { FFTVisualizerProps, FFTVisualizerHandle } from './components/FFTVisualizer.js'
 
 // Gradient helpers (re-exported from core for convenience)
 export { gradientPresets, gradientNames, resolveGradientStops, buildGradientLUT } from '@fft-visualizer/core'

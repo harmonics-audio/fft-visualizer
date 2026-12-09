@@ -1,5 +1,5 @@
-import { pcmToChannels } from './pcm'
-import type { FftProcessor } from '../wasm/pkg/fft_wasm'
+import { pcmToChannels } from './pcm.js'
+import type { FftProcessor } from '../wasm/pkg/fft_wasm.js'
 
 export interface WebSocketFftOptions {
   /** FFT window size (default: 2048) */
@@ -111,7 +111,7 @@ export function createWebSocketFft(options?: WebSocketFftOptions): WebSocketFftE
     if (processorRight) { processorRight.free(); processorRight = null }
     sampleRate = rate
 
-    const wasmModule = await import('../wasm/pkg/fft_wasm')
+    const wasmModule = await import('../wasm/pkg/fft_wasm.js')
     const { FftProcessor } = wasmModule
     processor = new FftProcessor(fftSize, bins, startFreq, endFreq, sampleRate)
     processorLeft = new FftProcessor(fftSize, bins, startFreq, endFreq, sampleRate)
